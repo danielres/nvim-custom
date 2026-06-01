@@ -7,9 +7,9 @@ require("plugins/git-signs")
 require("plugins/grug-far")
 require("plugins/lualine")
 require("plugins/mini") -- depends on grug-far
+require("plugins/refactorex")
 require("plugins/snacks") -- depends on grug-far
 require("plugins/which-key")
-require("plugins/refactorex")
 
 -- colorschemes
 require("plugins/colorschemes/transparent")

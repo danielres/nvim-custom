@@ -11,6 +11,7 @@ vim.lsp.config("emmet_language_server", {
 	root_markers = { ".git" },
 	filetypes = {
 		"css",
+		"elixir",
 		"heex",
 		"html",
 		"javascriptreact",
@@ -21,6 +22,7 @@ vim.lsp.config("emmet_language_server", {
 	},
 	init_options = {
 		includeLanguages = {
+			elixir = "html",
 			heex = "html",
 		},
 	},

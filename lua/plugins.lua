@@ -5,6 +5,7 @@ require("plugins/conform")
 require("plugins/flash")
 require("plugins/git-signs")
 require("plugins/grug-far")
+require("plugins/lualine")
 require("plugins/mini") -- depends on grug-far
 require("plugins/snacks") -- depends on grug-far
 require("plugins/which-key")

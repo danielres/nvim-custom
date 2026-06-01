@@ -1,10 +1,10 @@
-vim.lsp.config("expert", {
-	cmd = { "expert", "--stdio" },
+vim.lsp.config("elixirls", {
+	cmd = { "elixir-ls" },
 	root_markers = { "mix.exs", ".git" },
 	filetypes = { "elixir", "eelixir", "heex" },
 })
 
-vim.lsp.enable("expert")
+vim.lsp.enable("elixirls")
 
 vim.api.nvim_create_autocmd("LspAttach", {
 	group = vim.api.nvim_create_augroup("kickstart-lsp-attach", { clear = true }),

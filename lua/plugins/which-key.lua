@@ -19,6 +19,7 @@ require("which-key").setup({
 		{ "<leader><tab>", group = "Tabs" },
 		{ "<leader>t", group = "[T]oggle" },
 		{ "<leader>u", group = "[U]i" },
+		{ "<leader>v", group = "[V]im" },
 		{ "<leader>w", proxy = "<c-w>", desc = "[W]indow" },
 		{ "<c-w>c", desc = "[C]lose window" },
 		{ "<leader><leader>", group = "...Extra" },

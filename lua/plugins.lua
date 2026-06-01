@@ -11,6 +11,7 @@ require("plugins/lualine")
 require("plugins/mini") -- depends on grug-far
 require("plugins/refactorex")
 require("plugins/snacks") -- depends on grug-far
+require("plugins/treesitter")
 require("plugins/wakatime")
 require("plugins/which-key")
 

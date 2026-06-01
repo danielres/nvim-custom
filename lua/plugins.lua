@@ -1,4 +1,5 @@
 require("plugins/arborist")
+require("plugins/autotag")
 require("plugins/blink")
 require("plugins/conform")
 require("plugins/flash")

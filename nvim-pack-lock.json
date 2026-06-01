@@ -29,6 +29,10 @@
       "rev": "8edd468af4d63212b84d69b2ddb5ffc9023ef5eb",
       "src": "https://github.com/catppuccin/nvim"
     },
+    "refactorex.nvim": {
+      "rev": "f87b16d6cc06db26ccaa1463f9346982380ab89a",
+      "src": "https://github.com/synic/refactorex.nvim"
+    },
     "snacks.nvim": {
       "rev": "882c996cf28183f4d63640de0b4c02ec886d01f2",
       "src": "https://github.com/folke/snacks.nvim"

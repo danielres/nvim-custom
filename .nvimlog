@@ -1,0 +1,2 @@
+WRN 2026-05-29T05:42:47.704 c/vim-kickstart-modular.1304025 server_start:199: Failed to start server: operation not permitted: /run/user/1000/vim-kickstart-modular.2.0
+WRN 2026-05-29T05:42:54.621 c/vim-kickstart-modular.1304025 server_start:199: Failed to start server: operation not permitted: /run/user/1000/vim-custom.2.0

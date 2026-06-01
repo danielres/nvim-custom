@@ -1,0 +1,5 @@
+-- if not vim.g.neovide then
+-- 	vim.pack.add({
+-- 		{ src = "https://github.com/tribela/vim-transparent" },
+-- 	})
+-- end

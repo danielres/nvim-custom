@@ -6,6 +6,28 @@ vim.lsp.config("elixirls", {
 
 vim.lsp.enable("elixirls")
 
+vim.lsp.config("emmet_language_server", {
+	cmd = { "emmet-language-server", "--stdio" },
+	root_markers = { ".git" },
+	filetypes = {
+		"css",
+		"heex",
+		"html",
+		"javascriptreact",
+		"less",
+		"sass",
+		"scss",
+		"typescriptreact",
+	},
+	init_options = {
+		includeLanguages = {
+			heex = "html",
+		},
+	},
+})
+
+vim.lsp.enable("emmet_language_server")
+
 vim.api.nvim_create_autocmd("LspAttach", {
 	group = vim.api.nvim_create_augroup("kickstart-lsp-attach", { clear = true }),
 	callback = function(event)

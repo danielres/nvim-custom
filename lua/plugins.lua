@@ -1,5 +1,6 @@
 require("plugins/arborist")
 require("plugins/blink")
+require("plugins/conform")
 require("plugins/flash")
 require("plugins/git-signs")
 require("plugins/grug-far")

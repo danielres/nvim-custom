@@ -6,6 +6,7 @@ require("plugins/grug-far")
 require("plugins/mini") -- depends on grug-far
 require("plugins/snacks") -- depends on grug-far
 require("plugins/which-key")
+require("plugins/refactorex")
 
 -- colorschemes
 require("plugins/colorschemes/transparent")

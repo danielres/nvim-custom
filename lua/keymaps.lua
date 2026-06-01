@@ -1,6 +1,3 @@
-vim.g.mapleader = " "
-vim.g.maplocalleader = ","
-
 require("keymaps/base")
 require("keymaps/rulers")
 require("keymaps/smart-line-numbers")

@@ -1,7 +1,8 @@
 local autocmd = vim.api.nvim_create_autocmd
 local augroup = vim.api.nvim_create_augroup
 
--- Highlight yanked text
+-- Highlight yanked text =======================================================
+
 local highlight_group = augroup("YankHighlight", { clear = true })
 autocmd("TextYankPost", {
 	pattern = "*",
@@ -43,11 +44,15 @@ vim.api.nvim_create_autocmd("BufWritePost", {
 	end,
 })
 
+-- =============================================================================
+
 vim.api.nvim_create_autocmd(
 	-- { "FocusLost", "ModeChanged", "TextChanged", "BufEnter" },
 	{ "BufLeave", "FocusLost", "ModeChanged" },
 	{ desc = "autosave", pattern = "*", command = "silent! update" }
 )
+
+-- =============================================================================
 
 local checktime_group = vim.api.nvim_create_augroup("custom_checktime", { clear = true })
 
@@ -63,12 +68,16 @@ vim.api.nvim_create_autocmd({ "FocusGained", "BufEnter", "CursorHold", "CursorHo
 	end,
 })
 
+-- =============================================================================
+
 vim.api.nvim_create_autocmd("FileType", {
 	pattern = "markdown",
 	callback = function()
 		vim.opt_local.conceallevel = 2
 	end,
 })
+
+-- =============================================================================
 
 vim.api.nvim_create_autocmd({ "BufEnter", "DirChanged" }, {
 	callback = function()

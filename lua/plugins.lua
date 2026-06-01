@@ -2,7 +2,8 @@ require("plugins/arborist")
 require("plugins/blink")
 require("plugins/flash")
 require("plugins/git-signs")
-require("plugins/mini")
+require("plugins/grug-far")
+require("plugins/mini") -- depends on grug-far
 require("plugins/which-key")
 
 -- colorschemes

@@ -18,4 +18,5 @@ require("plugins/which-key")
 -- colorschemes
 require("plugins/colorschemes/transparent")
 require("plugins/colorschemes/catppuccin")
-vim.cmd.colorscheme("catppuccin")
+-- vim.cmd.colorscheme("catppuccin")
+vim.cmd.colorscheme("miniwinter")

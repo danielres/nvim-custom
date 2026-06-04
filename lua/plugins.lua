@@ -5,7 +5,7 @@ require("plugins/conform")
 require("plugins/dial")
 require("plugins/emmet")
 require("plugins/flash")
-require("plugins/git-signs")
+require("plugins/gitsigns")
 require("plugins/grug-far")
 require("plugins/lualine")
 require("plugins/mini") -- depends on grug-far

@@ -15,6 +15,8 @@ keymap("x", "<leader>sf", function() require("grug-far").with_visual_selection({
 -- stylua: ignore end
 
 -- snacks.nvim =================================================================
+local grep_uncommitted_lines = require("keymaps.grep-uncommitted-lines")
+
 keymap("n", ":", function()
 	Snacks.input({ prompt = "Command: ", completion = "command" }, function(value)
 		if value then
@@ -47,7 +49,8 @@ keymap("n", "<leader>gg", function() Snacks.lazygit.open(require("snacks").confi
 keymap("n", "<leader>gb", function() Snacks.picker.git_branches() end, { desc = "Git branches" })
 keymap("n", "<leader>gl", function() Snacks.picker.git_log() end, { desc = "Git log" })
 keymap("n", "<leader>gL", function() Snacks.picker.git_log_line() end, { desc = "Git log line" })
-keymap("n", "<leader>gs", function() Snacks.picker.git_status() end, { desc = "Git status" })
+keymap("n", "<leader>gf", function() Snacks.picker.git_status() end, { desc = "Git files (status)" })
+keymap("n", "<leader>gs", grep_uncommitted_lines, { desc = "Grep uncommitted lines" })
 keymap("n", "<leader>gw", function() Snacks.gitbrowse() end, { desc = "Git bro[w]se" })
 
 keymap("n", "<leader>gGi", function() Snacks.picker.gh_issue() end, { desc = "GitHub issues (open)" })

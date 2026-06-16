@@ -24,7 +24,7 @@ require("gitsigns").setup({
 			if vim.wo.diff then
 				vim.cmd.normal({ "]c", bang = true })
 			else
-				gitsigns.nav_hunk("next")
+				gitsigns.nav_hunk("next", { target= "all" })
 			end
 		end, { desc = "Jump to next [G]it change" })
 
@@ -32,7 +32,7 @@ require("gitsigns").setup({
 			if vim.wo.diff then
 				vim.cmd.normal({ "[c", bang = true })
 			else
-				gitsigns.nav_hunk("prev")
+				gitsigns.nav_hunk("prev", { target= "all" })
 			end
 		end, { desc = "Jump to previous [G]it change" })
 

@@ -1,44 +1,15 @@
-vim.lsp.config("elixirls", {
-	cmd = { "elixir-ls" },
-	root_markers = { "mix.exs", ".git" },
-	filetypes = { "elixir", "eelixir", "heex" },
-})
+-- vim.lsp.config("elixirls", {
+-- 	cmd = { "elixir-ls" },
+-- 	root_markers = { "mix.exs", ".git" },
+-- 	filetypes = { "elixir", "eelixir", "heex" },
+-- })
 
-vim.lsp.enable("elixirls")
+require("lsp/elixir")
+require("lsp/typescript")
+require("lsp/emmet")
+require("lsp/tailwind")
+require("lsp/css-variables")
 
-vim.lsp.enable('tsserver')
-
-vim.lsp.config('tsserver', {
-  cmd = {'typescript-language-server', '--stdio'},
-  filetypes = { 'typescript' },
-  root_dir = vim.fs.root(0, {'package.json', '.git'}),
-  on_attach = on_attach,
-  capabilities = capabilities,
-})
-
-vim.lsp.config("emmet_language_server", {
-	cmd = { "emmet-language-server", "--stdio" },
-	root_markers = { ".git" },
-	filetypes = {
-		"css",
-		"elixir",
-		"heex",
-		"html",
-		"javascriptreact",
-		"less",
-		"sass",
-		"scss",
-		"typescriptreact",
-	},
-	init_options = {
-		includeLanguages = {
-			elixir = "html",
-			heex = "html",
-		},
-	},
-})
-
-vim.lsp.enable("emmet_language_server")
 
 vim.api.nvim_create_autocmd("LspAttach", {
 	group = vim.api.nvim_create_augroup("kickstart-lsp-attach", { clear = true }),

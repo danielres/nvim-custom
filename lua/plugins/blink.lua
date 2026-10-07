@@ -1,5 +1,6 @@
 vim.pack.add({
 	{ src = "https://github.com/saghen/blink.cmp", version = vim.version.range("^1") },
+	-- { src = "https://github.com/rafamadriz/friendly-snippets" },
 })
 
 require("blink.cmp").setup({
@@ -42,7 +43,18 @@ require("blink.cmp").setup({
 		},
 	},
 
-  sources = {
-    default = { "lsp", "path", "snippets", "buffer" }
-  }
+	sources = {
+		default = { "snippets", "lsp", "path", "buffer" },
+		providers = {
+			snippets = {
+				score_offset = 5,
+			},
+			lsp = {
+				async = true,
+			},
+			buffer = {
+				async = true,
+			},
+		},
+	},
 })

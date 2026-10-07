@@ -74,6 +74,10 @@
       "rev": "dfbfaa967a6f7ec50789bead7ef87e336c1fa63c",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
+    "otter.nvim": {
+      "rev": "0b38ccef44a805e8b378f5f6ce38aad0642c9366",
+      "src": "https://github.com/jmbuhr/otter.nvim"
+    },
     "refactorex.nvim": {
       "rev": "f87b16d6cc06db26ccaa1463f9346982380ab89a",
       "src": "https://github.com/synic/refactorex.nvim"

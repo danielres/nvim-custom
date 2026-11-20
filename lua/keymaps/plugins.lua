@@ -96,8 +96,8 @@ keymap("n", "<localleader>D", function() Snacks.picker.lsp_declarations() end, {
 keymap("n", "<localleader>r", function() Snacks.picker.lsp_references() end, { desc = "References", nowait = true })
 keymap("n", "<localleader>I", function() Snacks.picker.lsp_implementations() end, { desc = "Goto implementation" })
 keymap("n", "<localleader>y", function() Snacks.picker.lsp_type_definitions() end, { desc = "Goto t[y]pe definition" })
-keymap("n", "<localleader>ai", function() Snacks.picker.lsp_incoming_calls() end, { desc = "C[a]lls incoming" })
-keymap("n", "<localleader>ao", function() Snacks.picker.lsp_outgoing_calls() end, { desc = "C[a]lls outgoing" })
+keymap("n", "<localleader>hi", function() Snacks.picker.lsp_incoming_calls() end, { desc = "C[a]lls incoming" })
+keymap("n", "<localleader>ho", function() Snacks.picker.lsp_outgoing_calls() end, { desc = "C[a]lls outgoing" })
 keymap("n", "<leader>ss", function() Snacks.picker.lsp_symbols() end, { desc = "LSP symbols" })
 keymap("n", "<leader>sS", function() Snacks.picker.lsp_workspace_symbols() end, { desc = "LSP workspace symbols" })
 

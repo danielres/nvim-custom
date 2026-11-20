@@ -5,6 +5,7 @@
 -- })
 
 require("lsp/elixir")
+require("lsp/refactorex")
 require("lsp/typescript")
 require("lsp/emmet")
 require("lsp/tailwind")

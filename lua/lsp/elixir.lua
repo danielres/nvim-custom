@@ -46,10 +46,18 @@
 --   end,
 -- }
 
-vim.lsp.config("elixirls", {
-	cmd = { "elixir-ls" },
+-- vim.lsp.config("elixirls", {
+-- 	cmd = { "elixir-ls" },
+-- 	root_markers = { "mix.exs", ".git" },
+-- 	filetypes = { "elixir", "eelixir", "heex" },
+-- })
+--
+-- vim.lsp.enable("elixirls")
+
+vim.lsp.config("expert", {
+	cmd = { "devenv", "--quiet", "shell", "--", "expert", "--stdio" },
 	root_markers = { "mix.exs", ".git" },
-	filetypes = { "elixir", "eelixir", "heex" },
+	filetypes = { "elixir", "eelixir", "heex", "surface" },
 })
 
-vim.lsp.enable("elixirls")
+vim.lsp.enable("expert")

@@ -10,8 +10,15 @@ Snacks.setup({
 	notifier = {},
 	picker = {
 		sources = {
-			files = { layout = { fullscreen = true } },
 			buffers = { layout = { fullscreen = true } },
+			diagnostics = { layout = { fullscreen = true } },
+			files = { layout = { fullscreen = true } },
+			keymaps = { layout = { fullscreen = true } },
+			recent = { layout = { fullscreen = true } },
+			smart = { layout = { fullscreen = true } },
+			git_branches = { layout = { fullscreen = true } },
+			gh_pr = { layout = { fullscreen = true } },
+
 			explorer = {
 				actions = {
 					grug_far = function(picker)

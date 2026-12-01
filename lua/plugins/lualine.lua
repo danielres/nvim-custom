@@ -7,6 +7,9 @@ vim.pack.add({
 })
 
 require("lualine").setup({
+	options = {
+		globalstatus = true,
+	},
 	sections = {
 		lualine_a = {
 			-- Custom component for macro recording feedback

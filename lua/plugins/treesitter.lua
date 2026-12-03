@@ -1,8 +1,14 @@
+-- Configure parser installation and updates in plugins/arborist.lua.
+-- This file configures selection, context, and custom HEEx queries.
+
+local select_parent = vim.fn.maparg("an", "x", false, true).callback
+local select_child = vim.fn.maparg("in", "x", false, true).callback
+
+vim.keymap.set("n", "<CR>", "v<CR>", { remap = true, desc = "Select syntax node" })
+vim.keymap.set("x", "<CR>", select_parent, { desc = "Expand syntax selection" })
+vim.keymap.set("x", "<BS>", select_child, { desc = "Shrink syntax selection" })
+
 vim.pack.add({
-  {
-    src = "https://github.com/nvim-treesitter/nvim-treesitter",
-    version = "master",
-  },
   {
     src = "https://github.com/nvim-treesitter/nvim-treesitter-context"
   },
@@ -33,23 +39,6 @@ local function tag_name(tag, source)
     end
   end
 end
-
-require("nvim-treesitter.configs").setup({
-  ensure_installed = { "elixir", "heex", "javascript", "typescript" },
-  auto_install = true,
-  highlight = {
-    enable = true,
-  },
-  incremental_selection = {
-    enable = true,
-    keymaps = {
-      init_selection = "<CR>",
-      node_incremental = "<CR>",
-      node_decremental = "<BS>",
-      scope_incremental = "<Tab>",
-    },
-  },
-})
 
 vim.treesitter.query.add_predicate("outside-script-body?", function(match, _, source, predicate)
   local node = captured_node(match, predicate[2])

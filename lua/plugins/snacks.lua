@@ -9,17 +9,11 @@ Snacks.setup({
 	image = {},
 	notifier = {},
 	picker = {
+		layouts = {
+			default = { fullscreen = true },
+			vertical = { fullscreen = true },
+		},
 		sources = {
-			buffers = { layout = { fullscreen = true } },
-			diagnostics = { layout = { fullscreen = true } },
-			files = { layout = { fullscreen = true } },
-			gh_pr = { layout = { fullscreen = true } },
-			git_branches = { layout = { fullscreen = true } },
-			keymaps = { layout = { fullscreen = true } },
-			lsp_references = { layout = { fullscreen = true } },
-			recent = { layout = { fullscreen = true } },
-			smart = { layout = { fullscreen = true } },
-
 			explorer = {
 				actions = {
 					grug_far = function(picker)

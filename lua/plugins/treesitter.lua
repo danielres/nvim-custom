@@ -4,7 +4,17 @@
 local select_parent = vim.fn.maparg("an", "x", false, true).callback
 local select_child = vim.fn.maparg("in", "x", false, true).callback
 
-vim.keymap.set("n", "<CR>", "v<CR>", { remap = true, desc = "Select syntax node" })
+vim.api.nvim_create_autocmd("FileType", {
+  callback = function(event)
+    if vim.bo[event.buf].buftype == "" then
+      vim.keymap.set("n", "<CR>", "v<CR>", {
+        buffer = event.buf,
+        remap = true,
+        desc = "Select syntax node",
+      })
+    end
+  end,
+})
 vim.keymap.set("x", "<CR>", select_parent, { desc = "Expand syntax selection" })
 vim.keymap.set("x", "<BS>", select_child, { desc = "Shrink syntax selection" })
 

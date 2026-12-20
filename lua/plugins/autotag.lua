@@ -18,3 +18,12 @@ require("nvim-ts-autotag").setup({
 	--   }
 	-- }
 })
+
+-- HEEx keeps mismatched closing tags as regular end nodes.
+local tags = require("nvim-ts-autotag.config.init")
+tags:add(tags:get("heex"):override("heex", {
+	element_tag = { "tag", "component" },
+	close_tag_pattern = { "end_tag", "end_component" },
+	close_name_tag_pattern = { "tag_name", "component_name" },
+}))
+tags:add_alias("elixir", "heex")

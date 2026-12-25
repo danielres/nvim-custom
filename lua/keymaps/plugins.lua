@@ -52,6 +52,13 @@ keymap("n", "<leader>gL", function() Snacks.picker.git_log_line() end, { desc = 
 keymap("n", "<leader>gf", function() Snacks.picker.git_status() end, { desc = "Git files (status)" })
 keymap("n", "<leader>gs", grep_uncommitted_lines, { desc = "Grep uncommitted lines" })
 keymap("n", "<leader>gw", function() Snacks.gitbrowse() end, { desc = "Git bro[w]se" })
+  keymap("n", "<leader>gm", function()
+    Snacks.picker.git_diff({
+      cmd_args = { "main...HEAD" },
+      staged = false,
+      group = true,
+    })
+  end, { desc = "Git files (branch) compared to [M]ain" })
 
 keymap("n", "<leader>gGi", function() Snacks.picker.gh_issue() end, { desc = "GitHub issues (open)" })
 keymap("n", "<leader>gGI", function() Snacks.picker.gh_issue({ state = "all" }) end, { desc = "GitHub issues (all)" })

@@ -15,6 +15,10 @@ vim.lsp.config("css_variables", {
   cmd = { 'css-variables-language-server', '--stdio' },
   filetypes = { 'css', 'scss', 'less' },
 
+  on_attach = function(client)
+    vim.lsp.document_color.enable(false, { client_id = client.id })
+  end,
+
   -- Taken from lsp/ts_ls.lua to handle simple projects and monorepos.
   root_dir = function(bufnr, on_dir)
     local root_markers = { 'package-lock.json', 'yarn.lock', 'pnpm-lock.yaml', 'bun.lockb', 'bun.lock' }

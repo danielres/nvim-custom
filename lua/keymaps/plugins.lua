@@ -15,7 +15,7 @@ keymap("x", "<leader>sf", function() require("grug-far").with_visual_selection({
 -- stylua: ignore end
 
 -- snacks.nvim =================================================================
-local grep_uncommitted_lines = require("keymaps.grep-uncommitted-lines")
+local grep_changed_lines = require("keymaps.grep-changed-lines")
 
 keymap("n", ":", function()
 	Snacks.input({ prompt = "Command: ", completion = "command" }, function(value)
@@ -50,7 +50,12 @@ keymap("n", "<leader>gb", function() Snacks.picker.git_branches() end, { desc = 
 keymap("n", "<leader>gl", function() Snacks.picker.git_log() end, { desc = "Git log" })
 keymap("n", "<leader>gL", function() Snacks.picker.git_log_line() end, { desc = "Git log line" })
 keymap("n", "<leader>gf", function() Snacks.picker.git_status() end, { desc = "Git files (status)" })
-keymap("n", "<leader>gs", grep_uncommitted_lines, { desc = "Grep uncommitted lines" })
+keymap("n", "<leader>gs", function()
+	grep_changed_lines("Grep uncommitted lines", { "HEAD" })
+end, { desc = "Grep uncommitted lines" })
+keymap("n", "<leader>gS", function()
+	grep_changed_lines("Grep branch lines", { "--merge-base", "main" })
+end, { desc = "Grep branch lines" })
 keymap("n", "<leader>gw", function() Snacks.gitbrowse() end, { desc = "Git bro[w]se" })
   keymap("n", "<leader>gm", function()
     Snacks.picker.git_diff({
